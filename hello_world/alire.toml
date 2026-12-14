@@ -1,0 +1,9 @@
+name = "hello_world"
+description = "Shiny new project"
+version = "0.1.0-dev"
+
+authors = ["Elie Duhamel"]
+maintainers = ["Elie Duhamel <elie.duhamel@kivas.fr>"]
+maintainers-logins = ["Duhamele"]
+
+executables = ["hello_world"]
