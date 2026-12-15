@@ -9,6 +9,7 @@ begin
    while IArg<=Ada.Command_Line.Argument_Count loop
       if Ada.Command_Line.Argument(IArg)="--help" then
          Ada.Text_IO.Put_Line (TextHelp);   
+         return;
       end if;
       if Ada.Command_Line.Argument(IArg)="--personne" then
          IArg:=IArg+1;
